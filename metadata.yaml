@@ -1,0 +1,6 @@
+name: xyxy_violence
+desc: 逍遥小猿暴力插件，可以设置对指定用户进行自动@并发送表情包
+help: 使用 /暴力 <用户名或@用户> 开启暴力，使用 /取消暴力 <用户名或@用户> 取消暴力
+version: v1.0.0
+author: yiktllw
+repo: https://github.com/yiktllw/astrbot_plugin_xyxy_violence

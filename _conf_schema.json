@@ -1,0 +1,20 @@
+{
+  "cooldown_seconds": {
+    "description": "冷却时间（秒）",
+    "type": "int",
+    "default": 60,
+    "hint": "设置暴力的冷却时间，单位为秒，避免频繁触发"
+  },
+  "enable_at_detection": {
+    "description": "启用@检测",
+    "type": "bool",
+    "default": true,
+    "hint": "启用后，可以通过@用户的方式添加暴力目标"
+  },
+  "meme_folder_name": {
+    "description": "表情包文件夹名称",
+    "type": "string",
+    "default": "meme",
+    "hint": "存放表情包的文件夹名称，相对于插件目录"
+  }
+}
